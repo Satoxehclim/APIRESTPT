@@ -1,7 +1,39 @@
-# .gitignore
+# Entornos virtuales
 venv/
+.venv/
+env/
+ENV/
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Base de datos local y estáticos recopilados
 db.sqlite3
+*.sqlite3
+*.sqlite3-journal
+staticfiles/
+*.log
+
+# Tests y cobertura
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Sistema operativo e IDEs
 .DS_Store
+Thumbs.db
 .vscode/
+.idea/
+*.swp
+*.swo
